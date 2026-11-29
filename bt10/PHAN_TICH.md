@@ -88,4 +88,8 @@ Hàm longest_growth_streak(revenues):
 
 Nếu muốn tìm cả chuỗi tăng và chuỗi giảm, có thể thực hiện chung trong một vòng lặp bằng cách bổ sung các biến theo dõi chuỗi giảm. Khi doanh thu bằng nhau thì đặt lại cả hai chuỗi.
 
+<<<<<<< HEAD
 Không cần duyệt thêm lượt, độ phức tạp thời gian vẫn là O(n) và bộ nhớ phụ là O(1).
+=======
+Không cần duyệt thêm lượt, độ phức tạp thời gian vẫn là O(n) và bộ nhớ phụ là O(1).
+>>>>>>> dcabcb3 (bt)
